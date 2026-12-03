@@ -1,6 +1,6 @@
 # workflows-web
 
-Reusable GitHub Actions workflows for the node stacks (`web`, `web-next`) of repos generated from [template-core](https://github.com/Richard-Lynch/template-core). Callers pin an exact tag (`@vX.Y.Z`). The python stacks' counterpart is [workflows-python](https://github.com/Richard-Lynch/workflows-python).
+Reusable GitHub Actions workflows for the node stacks (`web`) of repos generated from [template-core](https://github.com/Richard-Lynch/template-core). Callers pin an exact tag (`@vX.Y.Z`). The python stacks' counterpart is [workflows-python](https://github.com/Richard-Lynch/workflows-python).
 
 | ID | Workflow | What |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ Every step runs inside the caller's committed `.devcontainer/devcontainer.json` 
 
 | Input | Type | Default | What |
 | --- | --- | --- | --- |
-| `stack` | string | `web` | The stack's directory and make-target prefix (`web`, `web-next`) |
+| `stack` | string | `web` | The stack's directory and make-target prefix (`web`) |
 | `audit` | boolean | `true` | Run the `audit` job (`make <stack>-audit`) |
 | `image` | boolean | `true` | Cache the devcontainer image on pushes to main; one caller per repo sets it |
 | `fetch-depth` | number | `1` | Commits the lint, types, test and build jobs fetch; `0` = full history |

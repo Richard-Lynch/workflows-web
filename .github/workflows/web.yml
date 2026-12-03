@@ -1,4 +1,4 @@
-# Reusable gate for template-core's node stacks (web, web-next), one caller per stack. Called by tag:
+# Reusable gate for template-core's node stacks (web), one caller per stack. Called by tag:
 #   uses: Richard-Lynch/workflows-web/.github/workflows/web.yml@vX.Y.Z (exact tag; Renovate bumps it)
 # Every job runs one make target of the stack (`make <stack>-lint`, -types, -test, -build, -audit)
 # in the caller's committed devcontainer (RULE-0077) through the devcontainer-run action:
@@ -12,7 +12,7 @@ on:
   workflow_call:
     inputs:
       stack:
-        description: The node stack's directory and make-target prefix (`web`, `web-next`)
+        description: The node stack's directory and make-target prefix (`web`)
         type: string
         default: web
       audit:
