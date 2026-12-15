@@ -1,6 +1,6 @@
 # workflows-web
 
-Reusable GitHub Actions workflows for the node stacks (`web`) of repos generated from [template-core](https://github.com/Richard-Lynch/template-core). Callers pin an exact tag (`@vX.Y.Z`). The python stacks' counterpart is [workflows-python](https://github.com/Richard-Lynch/workflows-python).
+Reusable GitHub Actions workflows for the node stacks (`web`) of repos generated from [template-core](https://github.com/code-is-magic/template-core). Callers pin an exact tag (`@vX.Y.Z`). The python stacks' counterpart is [workflows-python](https://github.com/code-is-magic/workflows-python).
 
 | ID | Workflow | What |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ A template-core repo calls `web.yml` once per node stack, each with its own `sta
 ```yaml
 jobs:
   web:
-    uses: Richard-Lynch/workflows-web/.github/workflows/web.yml@vX.Y.Z
+    uses: code-is-magic/workflows-web/.github/workflows/web.yml@vX.Y.Z
     permissions:
       contents: read
       packages: write
@@ -56,7 +56,7 @@ Public: generic workflow config, no secrets. Callers' online zizmor audits (run 
 
 ## Pins
 
-Third-party actions are SHA-pinned (version in a comment). `web.yml` pins this repo's own `devcontainer-run` action by SHA too (its self-pin), at the last commit that changed the action; `zizmor.yml` allows ref-pins only for `Richard-Lynch/*`, for callers' exact tags. Check: `make lint`.
+Third-party actions are SHA-pinned (version in a comment). `web.yml` pins this repo's own `devcontainer-run` action by SHA too (its self-pin), at the last commit that changed the action; `zizmor.yml` allows ref-pins only for `code-is-magic/*`, for callers' exact tags. Check: `make lint`.
 
 ## Owner
 
